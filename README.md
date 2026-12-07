@@ -9,6 +9,16 @@
 
 ## 🚀 Featured Projects
 
+### [CrossPoint](https://github.com/bgowda14/CrossPoint)
+**Switch agents. Keep your context.**
+
+An open-source macOS plugin for switching between **Claude Code and Codex** while preserving conversation context, reference images and unfinished work. Supports manual switching, automatic fallback at confirmed usage limits, and return to the original Claude conversation.
+
+Built with **Swift**, **SQLite**, Claude Code hooks and Codex's native session importer. Uses existing provider subscriptions, with project-specific sharing consent and execution ownership controls.
+
+*Public alpha. Automatic fallback and return have been tested with simulated usage limits; genuine live quota exhaustion remains unverified.*
+
+
 ### 🏠 Astra: home AI assistant
 A voice assistant for the home: a **SwiftUI** iPhone app talking to a **FastAPI** server on a Linux machine.
 
