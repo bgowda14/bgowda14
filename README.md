@@ -32,9 +32,9 @@ Screens incoming calls on my own number: an AI asks who is calling and why, then
 
 `Python` `FastAPI` `PostgreSQL` `Twilio` `React Native` `AWS Lambda` `Docker`
 
-### Astra (private)
+### [Astra](https://github.com/bgowda14/astra)
 
-A home assistant spoken to through an iPhone or Mac: SwiftUI clients talk over Tailscale to a FastAPI server on a Linux machine. On-device speech recognition with a wake phrase, SQLite memory with local embeddings, smart lights and TV control, calendar and reminders. An early prototype built for one home, so the source stays private.
+A home assistant spoken to through an iPhone or Mac: SwiftUI clients talk over Tailscale to a FastAPI server on a Linux machine. On-device speech recognition with a wake phrase, SQLite memory with local embeddings, smart lights and TV control, calendar and reminders. An early prototype built for one home, so expect to adapt it before it runs in yours. Open source, Apache-2.0.
 
 `Swift` `Python` `FastAPI` `SQLite`
 
